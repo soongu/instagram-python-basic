@@ -1,0 +1,16 @@
+[project]
+name = "instagram-python-basic"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.0",
+]
+
+[tool.pytest.ini_options]
+# src 레이아웃: tests 에서 `from instagram.member import Member` 처럼 import 가능
+pythonpath = ["src"]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
