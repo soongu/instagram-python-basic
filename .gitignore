@@ -20,3 +20,4 @@ dist/
 
 # OMC 툴링 상태 (코드베이스 무관)
 .omc/
+.DS_Store
