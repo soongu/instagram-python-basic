@@ -16,7 +16,7 @@ print(posts)
 
 # 한 그릇에 종류가 섞여도 된다 (보통은 같은 종류로 담는 게 깔끔)
 mixed = ["jaehoon", 25, True]
-print(mixed)
+print(mixed)            # ['jaehoon', 25, True]
 
 # 몇 개 들어있나?
 print(len(likes))       # 4
